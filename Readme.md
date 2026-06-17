@@ -1,3 +1,6 @@
+python3 -m venv .venv
+.venv\Scripts\Activate.ps1
+.\.venv\Scripts\python.exe codifica.py
 con questo comando si prende il testo dal video di youtube
 python -m youtube_transcript_api _PStZNlJptQ > trascrizione.txt
 python -m youtube_transcript_api feN4w3iZHus --languages es > trascrizione.txt
