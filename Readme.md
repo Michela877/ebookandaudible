@@ -10,7 +10,7 @@ con questo codifichi il txt soltanto in testo
 
 con questo lo traduci 
 python .\traduci.py
-
+usare ebookmp3.py per audio con linguaggio naturale
 powershell -ExecutionPolicy Bypass -Command ".\texttospeach.ps1"
 
 
